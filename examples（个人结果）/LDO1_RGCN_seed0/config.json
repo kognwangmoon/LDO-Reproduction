@@ -1,0 +1,16 @@
+{
+  "model": "RGCN",
+  "seed": 0,
+  "steps": 10000,
+  "initial_random_steps": 1000,
+  "batch_size": 128,
+  "memory_size": 100000,
+  "episode_limit": 50,
+  "noise_type": "uniform",
+  "noise_sigma": 2,
+  "noise_sigma_min": 0.1,
+  "noise_sigma_decay": 0.999,
+  "reward": "upstream 95adf17",
+  "torch": "2.4.0+cpu",
+  "pdk_version": "0fe599b2afb6708d281543108caf8310912f54af"
+}
